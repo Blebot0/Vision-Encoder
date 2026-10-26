@@ -1,0 +1,40 @@
+\section{Problem Description}
+
+CLIP, DINOv2, MAE, and the Latent Diffusion autoencoder all map an image to a vector or a feature map, but the losses differ: image-text matching \cite{radford2021clip}, teacher-student self-supervision \cite{oquab2024dinov2}, masked pixel reconstruction \cite{he2022mae}, and a latent trained so a decoder can invert it \cite{rombach2022ldm}. People still swap these encoders as if the only difference is a leaderboard number. The motivation is to hold the readout fixed (Figure~1): freeze four public checkpoints and train the same small decoder separately on each. Token grids are $14\times14$, $16\times16$, or $28\times28$, so I interpolate to one map. CLIP and DINOv2 are not invertible, so a blurry reconstruction is not automatically a failure. Domain shift is the real test. The decoder has to stay small, or I stop measuring the encoder.
+
+\begin{center}
+\vspace{-0.25em}
+\includegraphics[width=0.74\linewidth]{figures/method_tight.png}\\[0.15em]
+{\footnotesize\textbf{Figure 1.} Four frozen encoders, one FeatureMap, three heads. Same architecture, separate weights.}
+\vspace{-0.2em}
+\end{center}
+
+\section{Related Work}
+
+CLIP reports zero-shot and linear-probe transfer on more than 30 datasets \cite{radford2021clip}. DINOv2 reports frozen features that beat OpenCLIP on most of their benches, and treats linear probing of MAE as the weaker readout \cite{oquab2024dinov2,he2022mae}. The LDM autoencoder is scored on how well its own decoder inverts the latent \cite{rombach2022ldm}. Linear probes are the usual frozen readout \cite{chen2020simclr,radford2021clip}. None of those tables train the same small head on the same images for reconstruction, retrieval, and segmentation.
+
+\section{Proposed Method}
+
+I use \texttt{openai/clip-vit-base-patch16}, \texttt{facebook/dinov2-base}, \texttt{facebook/vit-mae-base}, and the encoder of \texttt{stabilityai/sd-vae-ft-mse}. Each frozen wrapper returns a \texttt{FeatureMap} $(B, 256, 16, 16)$ and a global vector. A trained linear adapter maps channels to 256 and bilinear interpolation maps the grid to $16\times16$. Reconstruction is a short upsample stack with no skips, loss L1 plus $0.1$ LPIPS \cite{zhang2018lpips}. Segmentation reuses that trunk and ends in a $1\times1$ classifier (cross-entropy plus Dice). Retrieval caches the L2-normalized global vector and reports 5-NN, Recall@5, and a linear probe. Architecture is shared. Weights are not.
+
+\section{Datasets, Metrics, and Evaluation Plan}
+
+Eight public domains, 500 images each, 400/100, seed 42. Recon and retrieval on Imagenette, Food-101, EuroSAT, and QuickDraw; those plus segmentation on Pets, VOC, CelebAMask, and Kvasir. Metrics: L1 and LPIPS \cite{zhang2018lpips}; 5-NN, Recall@5, linear probe \cite{chen2020simclr,radford2021clip}; mIoU and Dice; FPS and VRAM. Numbers come from the CSVs.
+
+\section{Expected Results}
+
+This project will produce (1) an understanding of whether published encoder gaps still appear under a fixed readout; (2) a comparison protocol, not a new backbone; (3) a class report, not a publication plan; and (4) public code and a demo.
+
+\noindent
+\begin{minipage}[t]{0.55\textwidth}
+\raggedright
+\section{Timeline}
+Eight weeks, Oct 13 to Dec 7. Weeks 1--2: wrappers and data. Weeks 3--4: reconstruction, then retrieval. Weeks 5--7: segmentation, tables, and the demo. Week 8: report from the CSVs only.
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.42\textwidth}
+\raggedright
+\section{Project Support Details}
+24GB-class GPU. Frozen encoders.\\
+Public datasets and checkpoints.
+\end{minipage}
