@@ -1,0 +1,43 @@
+dataset: pets
+source: https://www.robots.ox.ac.uk/~vgg/data/pets/data/images.tar.gz
+seed: 42
+n_train: 400
+n_test: 100
+class	train	test	total
+Abyssinian	10	3	13
+Bengal	10	3	13
+Birman	10	3	13
+Bombay	11	2	13
+British_Shorthair	11	3	14
+Egyptian_Mau	12	2	14
+Maine_Coon	11	2	13
+Persian	10	3	13
+Ragdoll	10	3	13
+Russian_Blue	12	2	14
+Siamese	11	3	14
+Sphynx	12	2	14
+american_bulldog	11	3	14
+american_pit_bull_terrier	11	2	13
+basset_hound	10	3	13
+beagle	10	3	13
+boxer	11	3	14
+chihuahua	10	3	13
+english_cocker_spaniel	10	3	13
+english_setter	12	2	14
+german_shorthaired	11	3	14
+great_pyrenees	11	2	13
+havanese	11	3	14
+japanese_chin	10	3	13
+keeshond	12	2	14
+leonberger	10	3	13
+miniature_pinscher	11	3	14
+newfoundland	12	2	14
+pomeranian	11	3	14
+pug	12	2	14
+saint_bernard	10	3	13
+samoyed	11	3	14
+scottish_terrier	11	3	14
+shiba_inu	11	3	14
+staffordshire_bull_terrier	10	3	13
+wheaten_terrier	10	3	13
+yorkshire_terrier	11	3	14

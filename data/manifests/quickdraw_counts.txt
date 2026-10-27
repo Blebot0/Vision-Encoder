@@ -1,0 +1,16 @@
+dataset: quickdraw
+source: https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/<class>.npy
+seed: 42
+n_train: 400
+n_test: 100
+class	train	test	total
+airplane	40	10	50
+apple	40	10	50
+bicycle	40	10	50
+bird	40	10	50
+car	40	10	50
+cat	40	10	50
+dog	40	10	50
+fish	40	10	50
+flower	40	10	50
+house	40	10	50

@@ -1,0 +1,502 @@
+# source: https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-320.tgz
+image_id,split,path,mask_path,label,label_name
+n02102040_6196,test,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_6196.JPEG,,1,English springer
+n02102040_8287,test,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_8287.JPEG,,1,English springer
+n02102040_1022,test,data/raw/imagenette/imagenette2-320/val/n02102040/n02102040_1022.JPEG,,1,English springer
+ILSVRC2012_val_00018207,test,data/raw/imagenette/imagenette2-320/train/n02102040/ILSVRC2012_val_00018207.JPEG,,1,English springer
+n02102040_4555,test,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_4555.JPEG,,1,English springer
+n02102040_4015,test,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_4015.JPEG,,1,English springer
+n02102040_7376,test,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_7376.JPEG,,1,English springer
+n02102040_2876,test,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_2876.JPEG,,1,English springer
+n02102040_2246,test,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_2246.JPEG,,1,English springer
+n02102040_6256,test,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_6256.JPEG,,1,English springer
+n02102040_1305,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_1305.JPEG,,1,English springer
+n02102040_3258,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_3258.JPEG,,1,English springer
+n02102040_2652,train,data/raw/imagenette/imagenette2-320/val/n02102040/n02102040_2652.JPEG,,1,English springer
+n02102040_6625,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_6625.JPEG,,1,English springer
+n02102040_7629,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_7629.JPEG,,1,English springer
+ILSVRC2012_val_00022412,train,data/raw/imagenette/imagenette2-320/val/n02102040/ILSVRC2012_val_00022412.JPEG,,1,English springer
+n02102040_332,train,data/raw/imagenette/imagenette2-320/val/n02102040/n02102040_332.JPEG,,1,English springer
+n02102040_725,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_725.JPEG,,1,English springer
+n02102040_5091,train,data/raw/imagenette/imagenette2-320/val/n02102040/n02102040_5091.JPEG,,1,English springer
+n02102040_4619,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_4619.JPEG,,1,English springer
+n02102040_68,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_68.JPEG,,1,English springer
+n02102040_1261,train,data/raw/imagenette/imagenette2-320/val/n02102040/n02102040_1261.JPEG,,1,English springer
+n02102040_1234,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_1234.JPEG,,1,English springer
+n02102040_6630,train,data/raw/imagenette/imagenette2-320/val/n02102040/n02102040_6630.JPEG,,1,English springer
+n02102040_5216,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_5216.JPEG,,1,English springer
+n02102040_4801,train,data/raw/imagenette/imagenette2-320/val/n02102040/n02102040_4801.JPEG,,1,English springer
+n02102040_208,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_208.JPEG,,1,English springer
+n02102040_2326,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_2326.JPEG,,1,English springer
+n02102040_2950,train,data/raw/imagenette/imagenette2-320/val/n02102040/n02102040_2950.JPEG,,1,English springer
+n02102040_2000,train,data/raw/imagenette/imagenette2-320/val/n02102040/n02102040_2000.JPEG,,1,English springer
+n02102040_3065,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_3065.JPEG,,1,English springer
+n02102040_2256,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_2256.JPEG,,1,English springer
+n02102040_4579,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_4579.JPEG,,1,English springer
+n02102040_2344,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_2344.JPEG,,1,English springer
+n02102040_569,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_569.JPEG,,1,English springer
+n02102040_2698,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_2698.JPEG,,1,English springer
+n02102040_2505,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_2505.JPEG,,1,English springer
+n02102040_8150,train,data/raw/imagenette/imagenette2-320/val/n02102040/n02102040_8150.JPEG,,1,English springer
+n02102040_6147,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_6147.JPEG,,1,English springer
+n02102040_1209,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_1209.JPEG,,1,English springer
+n02102040_4867,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_4867.JPEG,,1,English springer
+n02102040_3963,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_3963.JPEG,,1,English springer
+n02102040_3103,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_3103.JPEG,,1,English springer
+n02102040_8294,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_8294.JPEG,,1,English springer
+n02102040_1097,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_1097.JPEG,,1,English springer
+n02102040_2743,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_2743.JPEG,,1,English springer
+n02102040_901,train,data/raw/imagenette/imagenette2-320/val/n02102040/n02102040_901.JPEG,,1,English springer
+ILSVRC2012_val_00014280,train,data/raw/imagenette/imagenette2-320/val/n02102040/ILSVRC2012_val_00014280.JPEG,,1,English springer
+n02102040_5101,train,data/raw/imagenette/imagenette2-320/val/n02102040/n02102040_5101.JPEG,,1,English springer
+n02102040_335,train,data/raw/imagenette/imagenette2-320/train/n02102040/n02102040_335.JPEG,,1,English springer
+n03394916_63083,test,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_63083.JPEG,,5,French horn
+n03394916_71778,test,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_71778.JPEG,,5,French horn
+n03394916_46931,test,data/raw/imagenette/imagenette2-320/val/n03394916/n03394916_46931.JPEG,,5,French horn
+n03394916_32726,test,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_32726.JPEG,,5,French horn
+n03394916_46521,test,data/raw/imagenette/imagenette2-320/val/n03394916/n03394916_46521.JPEG,,5,French horn
+n03394916_6830,test,data/raw/imagenette/imagenette2-320/val/n03394916/n03394916_6830.JPEG,,5,French horn
+n03394916_26831,test,data/raw/imagenette/imagenette2-320/val/n03394916/n03394916_26831.JPEG,,5,French horn
+n03394916_44383,test,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_44383.JPEG,,5,French horn
+n03394916_1594,test,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_1594.JPEG,,5,French horn
+n03394916_51735,test,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_51735.JPEG,,5,French horn
+n03394916_23008,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_23008.JPEG,,5,French horn
+n03394916_44724,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_44724.JPEG,,5,French horn
+n03394916_39786,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_39786.JPEG,,5,French horn
+n03394916_54831,train,data/raw/imagenette/imagenette2-320/val/n03394916/n03394916_54831.JPEG,,5,French horn
+n03394916_25775,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_25775.JPEG,,5,French horn
+n03394916_27139,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_27139.JPEG,,5,French horn
+n03394916_4747,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_4747.JPEG,,5,French horn
+n03394916_34573,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_34573.JPEG,,5,French horn
+n03394916_33283,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_33283.JPEG,,5,French horn
+n03394916_26346,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_26346.JPEG,,5,French horn
+n03394916_18048,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_18048.JPEG,,5,French horn
+n03394916_22791,train,data/raw/imagenette/imagenette2-320/val/n03394916/n03394916_22791.JPEG,,5,French horn
+n03394916_57855,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_57855.JPEG,,5,French horn
+n03394916_35688,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_35688.JPEG,,5,French horn
+n03394916_35544,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_35544.JPEG,,5,French horn
+n03394916_70259,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_70259.JPEG,,5,French horn
+n03394916_33663,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_33663.JPEG,,5,French horn
+n03394916_4867,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_4867.JPEG,,5,French horn
+n03394916_30968,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_30968.JPEG,,5,French horn
+n03394916_42550,train,data/raw/imagenette/imagenette2-320/val/n03394916/n03394916_42550.JPEG,,5,French horn
+n03394916_59361,train,data/raw/imagenette/imagenette2-320/val/n03394916/n03394916_59361.JPEG,,5,French horn
+n03394916_45069,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_45069.JPEG,,5,French horn
+n03394916_28561,train,data/raw/imagenette/imagenette2-320/val/n03394916/n03394916_28561.JPEG,,5,French horn
+n03394916_30808,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_30808.JPEG,,5,French horn
+n03394916_7216,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_7216.JPEG,,5,French horn
+n03394916_31444,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_31444.JPEG,,5,French horn
+n03394916_11523,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_11523.JPEG,,5,French horn
+n03394916_55028,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_55028.JPEG,,5,French horn
+n03394916_63965,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_63965.JPEG,,5,French horn
+n03394916_8733,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_8733.JPEG,,5,French horn
+n03394916_30460,train,data/raw/imagenette/imagenette2-320/val/n03394916/n03394916_30460.JPEG,,5,French horn
+n03394916_54183,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_54183.JPEG,,5,French horn
+n03394916_28977,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_28977.JPEG,,5,French horn
+n03394916_4035,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_4035.JPEG,,5,French horn
+n03394916_5461,train,data/raw/imagenette/imagenette2-320/val/n03394916/n03394916_5461.JPEG,,5,French horn
+n03394916_21040,train,data/raw/imagenette/imagenette2-320/val/n03394916/n03394916_21040.JPEG,,5,French horn
+n03394916_57578,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_57578.JPEG,,5,French horn
+n03394916_47417,train,data/raw/imagenette/imagenette2-320/train/n03394916/n03394916_47417.JPEG,,5,French horn
+n03394916_28651,train,data/raw/imagenette/imagenette2-320/val/n03394916/n03394916_28651.JPEG,,5,French horn
+n03394916_29580,train,data/raw/imagenette/imagenette2-320/val/n03394916/n03394916_29580.JPEG,,5,French horn
+n02979186_24124,test,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_24124.JPEG,,2,cassette player
+n02979186_24015,test,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_24015.JPEG,,2,cassette player
+n02979186_19634,test,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_19634.JPEG,,2,cassette player
+n02979186_13265,test,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_13265.JPEG,,2,cassette player
+n02979186_10546,test,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_10546.JPEG,,2,cassette player
+n02979186_12705,test,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_12705.JPEG,,2,cassette player
+n02979186_7820,test,data/raw/imagenette/imagenette2-320/val/n02979186/n02979186_7820.JPEG,,2,cassette player
+n02979186_13463,test,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_13463.JPEG,,2,cassette player
+n02979186_6718,test,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_6718.JPEG,,2,cassette player
+n02979186_5679,test,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_5679.JPEG,,2,cassette player
+n02979186_6056,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_6056.JPEG,,2,cassette player
+n02979186_6851,train,data/raw/imagenette/imagenette2-320/val/n02979186/n02979186_6851.JPEG,,2,cassette player
+n02979186_21575,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_21575.JPEG,,2,cassette player
+n02979186_23362,train,data/raw/imagenette/imagenette2-320/val/n02979186/n02979186_23362.JPEG,,2,cassette player
+n02979186_13636,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_13636.JPEG,,2,cassette player
+n02979186_16417,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_16417.JPEG,,2,cassette player
+n02979186_15747,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_15747.JPEG,,2,cassette player
+n02979186_6218,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_6218.JPEG,,2,cassette player
+n02979186_1988,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_1988.JPEG,,2,cassette player
+n02979186_20631,train,data/raw/imagenette/imagenette2-320/val/n02979186/n02979186_20631.JPEG,,2,cassette player
+n02979186_5932,train,data/raw/imagenette/imagenette2-320/val/n02979186/n02979186_5932.JPEG,,2,cassette player
+n02979186_15862,train,data/raw/imagenette/imagenette2-320/val/n02979186/n02979186_15862.JPEG,,2,cassette player
+ILSVRC2012_val_00017775,train,data/raw/imagenette/imagenette2-320/train/n02979186/ILSVRC2012_val_00017775.JPEG,,2,cassette player
+n02979186_3119,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_3119.JPEG,,2,cassette player
+n02979186_205,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_205.JPEG,,2,cassette player
+n02979186_10111,train,data/raw/imagenette/imagenette2-320/val/n02979186/n02979186_10111.JPEG,,2,cassette player
+n02979186_10179,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_10179.JPEG,,2,cassette player
+n02979186_14428,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_14428.JPEG,,2,cassette player
+n02979186_7440,train,data/raw/imagenette/imagenette2-320/val/n02979186/n02979186_7440.JPEG,,2,cassette player
+n02979186_25278,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_25278.JPEG,,2,cassette player
+n02979186_6636,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_6636.JPEG,,2,cassette player
+n02979186_2141,train,data/raw/imagenette/imagenette2-320/val/n02979186/n02979186_2141.JPEG,,2,cassette player
+n02979186_3674,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_3674.JPEG,,2,cassette player
+n02979186_27643,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_27643.JPEG,,2,cassette player
+n02979186_16819,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_16819.JPEG,,2,cassette player
+n02979186_14403,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_14403.JPEG,,2,cassette player
+n02979186_7529,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_7529.JPEG,,2,cassette player
+n02979186_5346,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_5346.JPEG,,2,cassette player
+n02979186_3349,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_3349.JPEG,,2,cassette player
+n02979186_6398,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_6398.JPEG,,2,cassette player
+n02979186_10271,train,data/raw/imagenette/imagenette2-320/val/n02979186/n02979186_10271.JPEG,,2,cassette player
+n02979186_25129,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_25129.JPEG,,2,cassette player
+n02979186_6335,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_6335.JPEG,,2,cassette player
+n02979186_15019,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_15019.JPEG,,2,cassette player
+n02979186_19034,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_19034.JPEG,,2,cassette player
+n02979186_15335,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_15335.JPEG,,2,cassette player
+n02979186_2226,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_2226.JPEG,,2,cassette player
+n02979186_5162,train,data/raw/imagenette/imagenette2-320/val/n02979186/n02979186_5162.JPEG,,2,cassette player
+n02979186_5994,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_5994.JPEG,,2,cassette player
+n02979186_14047,train,data/raw/imagenette/imagenette2-320/train/n02979186/n02979186_14047.JPEG,,2,cassette player
+n03000684_32889,test,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_32889.JPEG,,3,chain saw
+n03000684_9065,test,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_9065.JPEG,,3,chain saw
+n03000684_31483,test,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_31483.JPEG,,3,chain saw
+n03000684_2960,test,data/raw/imagenette/imagenette2-320/val/n03000684/n03000684_2960.JPEG,,3,chain saw
+n03000684_32301,test,data/raw/imagenette/imagenette2-320/val/n03000684/n03000684_32301.JPEG,,3,chain saw
+n03000684_22892,test,data/raw/imagenette/imagenette2-320/val/n03000684/n03000684_22892.JPEG,,3,chain saw
+n03000684_11113,test,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_11113.JPEG,,3,chain saw
+n03000684_18153,test,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_18153.JPEG,,3,chain saw
+n03000684_16884,test,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_16884.JPEG,,3,chain saw
+n03000684_22294,test,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_22294.JPEG,,3,chain saw
+n03000684_16611,train,data/raw/imagenette/imagenette2-320/val/n03000684/n03000684_16611.JPEG,,3,chain saw
+n03000684_1643,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_1643.JPEG,,3,chain saw
+n03000684_2094,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_2094.JPEG,,3,chain saw
+n03000684_11528,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_11528.JPEG,,3,chain saw
+n03000684_2319,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_2319.JPEG,,3,chain saw
+n03000684_24493,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_24493.JPEG,,3,chain saw
+n03000684_20114,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_20114.JPEG,,3,chain saw
+n03000684_5970,train,data/raw/imagenette/imagenette2-320/val/n03000684/n03000684_5970.JPEG,,3,chain saw
+n03000684_6552,train,data/raw/imagenette/imagenette2-320/val/n03000684/n03000684_6552.JPEG,,3,chain saw
+n03000684_1964,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_1964.JPEG,,3,chain saw
+n03000684_4467,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_4467.JPEG,,3,chain saw
+n03000684_1000,train,data/raw/imagenette/imagenette2-320/val/n03000684/n03000684_1000.JPEG,,3,chain saw
+n03000684_16782,train,data/raw/imagenette/imagenette2-320/val/n03000684/n03000684_16782.JPEG,,3,chain saw
+n03000684_9005,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_9005.JPEG,,3,chain saw
+n03000684_15406,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_15406.JPEG,,3,chain saw
+n03000684_2452,train,data/raw/imagenette/imagenette2-320/val/n03000684/n03000684_2452.JPEG,,3,chain saw
+n03000684_4631,train,data/raw/imagenette/imagenette2-320/val/n03000684/n03000684_4631.JPEG,,3,chain saw
+ILSVRC2012_val_00042035,train,data/raw/imagenette/imagenette2-320/train/n03000684/ILSVRC2012_val_00042035.JPEG,,3,chain saw
+n03000684_6819,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_6819.JPEG,,3,chain saw
+n03000684_35548,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_35548.JPEG,,3,chain saw
+n03000684_15578,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_15578.JPEG,,3,chain saw
+n03000684_11849,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_11849.JPEG,,3,chain saw
+n03000684_18367,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_18367.JPEG,,3,chain saw
+n03000684_15196,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_15196.JPEG,,3,chain saw
+n03000684_14817,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_14817.JPEG,,3,chain saw
+n03000684_12255,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_12255.JPEG,,3,chain saw
+n03000684_1108,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_1108.JPEG,,3,chain saw
+n03000684_14206,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_14206.JPEG,,3,chain saw
+n03000684_14112,train,data/raw/imagenette/imagenette2-320/val/n03000684/n03000684_14112.JPEG,,3,chain saw
+n03000684_11465,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_11465.JPEG,,3,chain saw
+n03000684_4353,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_4353.JPEG,,3,chain saw
+n03000684_6131,train,data/raw/imagenette/imagenette2-320/val/n03000684/n03000684_6131.JPEG,,3,chain saw
+n03000684_20943,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_20943.JPEG,,3,chain saw
+n03000684_7489,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_7489.JPEG,,3,chain saw
+n03000684_24332,train,data/raw/imagenette/imagenette2-320/val/n03000684/n03000684_24332.JPEG,,3,chain saw
+n03000684_9440,train,data/raw/imagenette/imagenette2-320/val/n03000684/n03000684_9440.JPEG,,3,chain saw
+n03000684_11329,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_11329.JPEG,,3,chain saw
+n03000684_1618,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_1618.JPEG,,3,chain saw
+n03000684_1210,train,data/raw/imagenette/imagenette2-320/val/n03000684/n03000684_1210.JPEG,,3,chain saw
+n03000684_16839,train,data/raw/imagenette/imagenette2-320/train/n03000684/n03000684_16839.JPEG,,3,chain saw
+n03028079_24935,test,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_24935.JPEG,,4,church
+n03028079_9623,test,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_9623.JPEG,,4,church
+n03028079_26177,test,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_26177.JPEG,,4,church
+n03028079_29414,test,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_29414.JPEG,,4,church
+n03028079_3264,test,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_3264.JPEG,,4,church
+n03028079_8856,test,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_8856.JPEG,,4,church
+n03028079_9096,test,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_9096.JPEG,,4,church
+n03028079_39986,test,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_39986.JPEG,,4,church
+n03028079_42222,test,data/raw/imagenette/imagenette2-320/val/n03028079/n03028079_42222.JPEG,,4,church
+n03028079_48955,test,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_48955.JPEG,,4,church
+n03028079_5826,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_5826.JPEG,,4,church
+n03028079_2756,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_2756.JPEG,,4,church
+n03028079_15265,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_15265.JPEG,,4,church
+n03028079_31112,train,data/raw/imagenette/imagenette2-320/val/n03028079/n03028079_31112.JPEG,,4,church
+n03028079_20069,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_20069.JPEG,,4,church
+n03028079_9877,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_9877.JPEG,,4,church
+n03028079_15392,train,data/raw/imagenette/imagenette2-320/val/n03028079/n03028079_15392.JPEG,,4,church
+n03028079_9507,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_9507.JPEG,,4,church
+n03028079_76427,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_76427.JPEG,,4,church
+n03028079_49798,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_49798.JPEG,,4,church
+n03028079_3389,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_3389.JPEG,,4,church
+n03028079_9986,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_9986.JPEG,,4,church
+n03028079_27106,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_27106.JPEG,,4,church
+n03028079_7471,train,data/raw/imagenette/imagenette2-320/val/n03028079/n03028079_7471.JPEG,,4,church
+n03028079_17432,train,data/raw/imagenette/imagenette2-320/val/n03028079/n03028079_17432.JPEG,,4,church
+n03028079_2375,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_2375.JPEG,,4,church
+n03028079_20195,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_20195.JPEG,,4,church
+n03028079_5585,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_5585.JPEG,,4,church
+n03028079_36821,train,data/raw/imagenette/imagenette2-320/val/n03028079/n03028079_36821.JPEG,,4,church
+n03028079_34799,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_34799.JPEG,,4,church
+n03028079_80,train,data/raw/imagenette/imagenette2-320/val/n03028079/n03028079_80.JPEG,,4,church
+n03028079_13573,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_13573.JPEG,,4,church
+n03028079_12023,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_12023.JPEG,,4,church
+n03028079_19193,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_19193.JPEG,,4,church
+n03028079_6491,train,data/raw/imagenette/imagenette2-320/val/n03028079/n03028079_6491.JPEG,,4,church
+n03028079_9137,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_9137.JPEG,,4,church
+n03028079_956,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_956.JPEG,,4,church
+n03028079_10376,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_10376.JPEG,,4,church
+n03028079_8132,train,data/raw/imagenette/imagenette2-320/val/n03028079/n03028079_8132.JPEG,,4,church
+n03028079_699,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_699.JPEG,,4,church
+n03028079_2585,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_2585.JPEG,,4,church
+n03028079_236,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_236.JPEG,,4,church
+n03028079_2716,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_2716.JPEG,,4,church
+n03028079_93165,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_93165.JPEG,,4,church
+n03028079_35828,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_35828.JPEG,,4,church
+n03028079_9768,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_9768.JPEG,,4,church
+n03028079_55516,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_55516.JPEG,,4,church
+n03028079_17165,train,data/raw/imagenette/imagenette2-320/train/n03028079/n03028079_17165.JPEG,,4,church
+n03028079_1090,train,data/raw/imagenette/imagenette2-320/val/n03028079/n03028079_1090.JPEG,,4,church
+ILSVRC2012_val_00042264,train,data/raw/imagenette/imagenette2-320/train/n03028079/ILSVRC2012_val_00042264.JPEG,,4,church
+n03417042_27586,test,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_27586.JPEG,,6,garbage truck
+n03417042_8361,test,data/raw/imagenette/imagenette2-320/val/n03417042/n03417042_8361.JPEG,,6,garbage truck
+n03417042_20123,test,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_20123.JPEG,,6,garbage truck
+n03417042_17108,test,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_17108.JPEG,,6,garbage truck
+n03417042_3679,test,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_3679.JPEG,,6,garbage truck
+n03417042_15482,test,data/raw/imagenette/imagenette2-320/val/n03417042/n03417042_15482.JPEG,,6,garbage truck
+n03417042_7116,test,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_7116.JPEG,,6,garbage truck
+n03417042_992,test,data/raw/imagenette/imagenette2-320/val/n03417042/n03417042_992.JPEG,,6,garbage truck
+n03417042_8367,test,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_8367.JPEG,,6,garbage truck
+n03417042_11611,test,data/raw/imagenette/imagenette2-320/val/n03417042/n03417042_11611.JPEG,,6,garbage truck
+n03417042_1668,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_1668.JPEG,,6,garbage truck
+n03417042_11072,train,data/raw/imagenette/imagenette2-320/val/n03417042/n03417042_11072.JPEG,,6,garbage truck
+n03417042_2514,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_2514.JPEG,,6,garbage truck
+ILSVRC2012_val_00047189,train,data/raw/imagenette/imagenette2-320/train/n03417042/ILSVRC2012_val_00047189.JPEG,,6,garbage truck
+ILSVRC2012_val_00028190,train,data/raw/imagenette/imagenette2-320/val/n03417042/ILSVRC2012_val_00028190.JPEG,,6,garbage truck
+n03417042_12988,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_12988.JPEG,,6,garbage truck
+n03417042_22064,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_22064.JPEG,,6,garbage truck
+n03417042_698,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_698.JPEG,,6,garbage truck
+n03417042_9021,train,data/raw/imagenette/imagenette2-320/val/n03417042/n03417042_9021.JPEG,,6,garbage truck
+n03417042_27253,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_27253.JPEG,,6,garbage truck
+n03417042_6654,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_6654.JPEG,,6,garbage truck
+n03417042_12560,train,data/raw/imagenette/imagenette2-320/val/n03417042/n03417042_12560.JPEG,,6,garbage truck
+n03417042_11037,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_11037.JPEG,,6,garbage truck
+n03417042_10754,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_10754.JPEG,,6,garbage truck
+n03417042_26713,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_26713.JPEG,,6,garbage truck
+n03417042_11527,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_11527.JPEG,,6,garbage truck
+n03417042_1963,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_1963.JPEG,,6,garbage truck
+ILSVRC2012_val_00007477,train,data/raw/imagenette/imagenette2-320/train/n03417042/ILSVRC2012_val_00007477.JPEG,,6,garbage truck
+n03417042_12190,train,data/raw/imagenette/imagenette2-320/val/n03417042/n03417042_12190.JPEG,,6,garbage truck
+ILSVRC2012_val_00029377,train,data/raw/imagenette/imagenette2-320/train/n03417042/ILSVRC2012_val_00029377.JPEG,,6,garbage truck
+n03417042_19476,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_19476.JPEG,,6,garbage truck
+n03417042_15893,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_15893.JPEG,,6,garbage truck
+n03417042_3748,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_3748.JPEG,,6,garbage truck
+n03417042_4613,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_4613.JPEG,,6,garbage truck
+n03417042_27862,train,data/raw/imagenette/imagenette2-320/val/n03417042/n03417042_27862.JPEG,,6,garbage truck
+n03417042_19355,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_19355.JPEG,,6,garbage truck
+n03417042_1126,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_1126.JPEG,,6,garbage truck
+ILSVRC2012_val_00013925,train,data/raw/imagenette/imagenette2-320/train/n03417042/ILSVRC2012_val_00013925.JPEG,,6,garbage truck
+n03417042_4542,train,data/raw/imagenette/imagenette2-320/val/n03417042/n03417042_4542.JPEG,,6,garbage truck
+n03417042_2035,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_2035.JPEG,,6,garbage truck
+n03417042_3298,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_3298.JPEG,,6,garbage truck
+n03417042_10563,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_10563.JPEG,,6,garbage truck
+n03417042_8051,train,data/raw/imagenette/imagenette2-320/val/n03417042/n03417042_8051.JPEG,,6,garbage truck
+n03417042_5576,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_5576.JPEG,,6,garbage truck
+n03417042_29267,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_29267.JPEG,,6,garbage truck
+n03417042_5648,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_5648.JPEG,,6,garbage truck
+n03417042_7472,train,data/raw/imagenette/imagenette2-320/val/n03417042/n03417042_7472.JPEG,,6,garbage truck
+n03417042_11306,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_11306.JPEG,,6,garbage truck
+n03417042_22828,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_22828.JPEG,,6,garbage truck
+n03417042_4975,train,data/raw/imagenette/imagenette2-320/train/n03417042/n03417042_4975.JPEG,,6,garbage truck
+ILSVRC2012_val_00031412,test,data/raw/imagenette/imagenette2-320/val/n03425413/ILSVRC2012_val_00031412.JPEG,,7,gas pump
+n03425413_7393,test,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_7393.JPEG,,7,gas pump
+n03425413_16678,test,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_16678.JPEG,,7,gas pump
+n03425413_4532,test,data/raw/imagenette/imagenette2-320/val/n03425413/n03425413_4532.JPEG,,7,gas pump
+n03425413_20747,test,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_20747.JPEG,,7,gas pump
+n03425413_9905,test,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_9905.JPEG,,7,gas pump
+ILSVRC2012_val_00020951,test,data/raw/imagenette/imagenette2-320/val/n03425413/ILSVRC2012_val_00020951.JPEG,,7,gas pump
+n03425413_15312,test,data/raw/imagenette/imagenette2-320/val/n03425413/n03425413_15312.JPEG,,7,gas pump
+n03425413_23321,test,data/raw/imagenette/imagenette2-320/val/n03425413/n03425413_23321.JPEG,,7,gas pump
+n03425413_14935,test,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_14935.JPEG,,7,gas pump
+n03425413_8761,train,data/raw/imagenette/imagenette2-320/val/n03425413/n03425413_8761.JPEG,,7,gas pump
+n03425413_29148,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_29148.JPEG,,7,gas pump
+n03425413_13479,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_13479.JPEG,,7,gas pump
+n03425413_7826,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_7826.JPEG,,7,gas pump
+n03425413_16965,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_16965.JPEG,,7,gas pump
+n03425413_8077,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_8077.JPEG,,7,gas pump
+n03425413_729,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_729.JPEG,,7,gas pump
+n03425413_20558,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_20558.JPEG,,7,gas pump
+n03425413_21996,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_21996.JPEG,,7,gas pump
+n03425413_21283,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_21283.JPEG,,7,gas pump
+n03425413_12839,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_12839.JPEG,,7,gas pump
+n03425413_28327,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_28327.JPEG,,7,gas pump
+n03425413_30283,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_30283.JPEG,,7,gas pump
+n03425413_26127,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_26127.JPEG,,7,gas pump
+n03425413_3103,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_3103.JPEG,,7,gas pump
+n03425413_7645,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_7645.JPEG,,7,gas pump
+n03425413_2358,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_2358.JPEG,,7,gas pump
+n03425413_7383,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_7383.JPEG,,7,gas pump
+n03425413_20992,train,data/raw/imagenette/imagenette2-320/val/n03425413/n03425413_20992.JPEG,,7,gas pump
+n03425413_14596,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_14596.JPEG,,7,gas pump
+n03425413_20763,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_20763.JPEG,,7,gas pump
+n03425413_7471,train,data/raw/imagenette/imagenette2-320/val/n03425413/n03425413_7471.JPEG,,7,gas pump
+n03425413_13328,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_13328.JPEG,,7,gas pump
+n03425413_21045,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_21045.JPEG,,7,gas pump
+n03425413_1255,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_1255.JPEG,,7,gas pump
+n03425413_11396,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_11396.JPEG,,7,gas pump
+n03425413_21707,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_21707.JPEG,,7,gas pump
+n03425413_15569,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_15569.JPEG,,7,gas pump
+n03425413_26733,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_26733.JPEG,,7,gas pump
+n03425413_32926,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_32926.JPEG,,7,gas pump
+n03425413_14554,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_14554.JPEG,,7,gas pump
+n03425413_15571,train,data/raw/imagenette/imagenette2-320/val/n03425413/n03425413_15571.JPEG,,7,gas pump
+n03425413_16724,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_16724.JPEG,,7,gas pump
+n03425413_8557,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_8557.JPEG,,7,gas pump
+n03425413_27335,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_27335.JPEG,,7,gas pump
+n03425413_1469,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_1469.JPEG,,7,gas pump
+n03425413_15577,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_15577.JPEG,,7,gas pump
+n03425413_16992,train,data/raw/imagenette/imagenette2-320/val/n03425413/n03425413_16992.JPEG,,7,gas pump
+n03425413_16468,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_16468.JPEG,,7,gas pump
+n03425413_15944,train,data/raw/imagenette/imagenette2-320/train/n03425413/n03425413_15944.JPEG,,7,gas pump
+n03445777_5139,test,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_5139.JPEG,,8,golf ball
+n03445777_8956,test,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_8956.JPEG,,8,golf ball
+n03445777_7915,test,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_7915.JPEG,,8,golf ball
+n03445777_6489,test,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_6489.JPEG,,8,golf ball
+n03445777_4914,test,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_4914.JPEG,,8,golf ball
+n03445777_15692,test,data/raw/imagenette/imagenette2-320/val/n03445777/n03445777_15692.JPEG,,8,golf ball
+n03445777_13366,test,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_13366.JPEG,,8,golf ball
+n03445777_9515,test,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_9515.JPEG,,8,golf ball
+n03445777_13570,test,data/raw/imagenette/imagenette2-320/val/n03445777/n03445777_13570.JPEG,,8,golf ball
+ILSVRC2012_val_00031954,test,data/raw/imagenette/imagenette2-320/train/n03445777/ILSVRC2012_val_00031954.JPEG,,8,golf ball
+n03445777_17477,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_17477.JPEG,,8,golf ball
+ILSVRC2012_val_00020781,train,data/raw/imagenette/imagenette2-320/val/n03445777/ILSVRC2012_val_00020781.JPEG,,8,golf ball
+n03445777_11789,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_11789.JPEG,,8,golf ball
+n03445777_14165,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_14165.JPEG,,8,golf ball
+n03445777_13736,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_13736.JPEG,,8,golf ball
+n03445777_9380,train,data/raw/imagenette/imagenette2-320/val/n03445777/n03445777_9380.JPEG,,8,golf ball
+n03445777_4615,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_4615.JPEG,,8,golf ball
+n03445777_20454,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_20454.JPEG,,8,golf ball
+n03445777_384,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_384.JPEG,,8,golf ball
+n03445777_4097,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_4097.JPEG,,8,golf ball
+n03445777_12882,train,data/raw/imagenette/imagenette2-320/val/n03445777/n03445777_12882.JPEG,,8,golf ball
+n03445777_844,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_844.JPEG,,8,golf ball
+n03445777_7152,train,data/raw/imagenette/imagenette2-320/val/n03445777/n03445777_7152.JPEG,,8,golf ball
+n03445777_461,train,data/raw/imagenette/imagenette2-320/val/n03445777/n03445777_461.JPEG,,8,golf ball
+n03445777_5216,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_5216.JPEG,,8,golf ball
+n03445777_6427,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_6427.JPEG,,8,golf ball
+n03445777_13831,train,data/raw/imagenette/imagenette2-320/val/n03445777/n03445777_13831.JPEG,,8,golf ball
+n03445777_5670,train,data/raw/imagenette/imagenette2-320/val/n03445777/n03445777_5670.JPEG,,8,golf ball
+n03445777_3816,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_3816.JPEG,,8,golf ball
+n03445777_4035,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_4035.JPEG,,8,golf ball
+n03445777_7181,train,data/raw/imagenette/imagenette2-320/val/n03445777/n03445777_7181.JPEG,,8,golf ball
+n03445777_4048,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_4048.JPEG,,8,golf ball
+n03445777_13783,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_13783.JPEG,,8,golf ball
+n03445777_9381,train,data/raw/imagenette/imagenette2-320/val/n03445777/n03445777_9381.JPEG,,8,golf ball
+n03445777_3529,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_3529.JPEG,,8,golf ball
+n03445777_7251,train,data/raw/imagenette/imagenette2-320/val/n03445777/n03445777_7251.JPEG,,8,golf ball
+n03445777_1698,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_1698.JPEG,,8,golf ball
+n03445777_3890,train,data/raw/imagenette/imagenette2-320/val/n03445777/n03445777_3890.JPEG,,8,golf ball
+n03445777_9340,train,data/raw/imagenette/imagenette2-320/val/n03445777/n03445777_9340.JPEG,,8,golf ball
+n03445777_12500,train,data/raw/imagenette/imagenette2-320/val/n03445777/n03445777_12500.JPEG,,8,golf ball
+n03445777_5766,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_5766.JPEG,,8,golf ball
+n03445777_9248,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_9248.JPEG,,8,golf ball
+n03445777_12789,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_12789.JPEG,,8,golf ball
+n03445777_14816,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_14816.JPEG,,8,golf ball
+n03445777_2059,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_2059.JPEG,,8,golf ball
+ILSVRC2012_val_00038768,train,data/raw/imagenette/imagenette2-320/train/n03445777/ILSVRC2012_val_00038768.JPEG,,8,golf ball
+n03445777_2486,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_2486.JPEG,,8,golf ball
+n03445777_18007,train,data/raw/imagenette/imagenette2-320/train/n03445777/n03445777_18007.JPEG,,8,golf ball
+n03445777_1401,train,data/raw/imagenette/imagenette2-320/val/n03445777/n03445777_1401.JPEG,,8,golf ball
+ILSVRC2012_val_00024405,train,data/raw/imagenette/imagenette2-320/train/n03445777/ILSVRC2012_val_00024405.JPEG,,8,golf ball
+n03888257_8423,test,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_8423.JPEG,,9,parachute
+n03888257_5442,test,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_5442.JPEG,,9,parachute
+n03888257_11931,test,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_11931.JPEG,,9,parachute
+n03888257_3142,test,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_3142.JPEG,,9,parachute
+n03888257_59412,test,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_59412.JPEG,,9,parachute
+n03888257_11561,test,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_11561.JPEG,,9,parachute
+n03888257_34355,test,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_34355.JPEG,,9,parachute
+n03888257_12323,test,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_12323.JPEG,,9,parachute
+n03888257_6331,test,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_6331.JPEG,,9,parachute
+n03888257_46879,test,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_46879.JPEG,,9,parachute
+n03888257_21093,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_21093.JPEG,,9,parachute
+n03888257_10495,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_10495.JPEG,,9,parachute
+n03888257_9812,train,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_9812.JPEG,,9,parachute
+n03888257_29854,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_29854.JPEG,,9,parachute
+n03888257_10341,train,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_10341.JPEG,,9,parachute
+n03888257_457,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_457.JPEG,,9,parachute
+n03888257_22115,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_22115.JPEG,,9,parachute
+n03888257_30158,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_30158.JPEG,,9,parachute
+n03888257_19451,train,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_19451.JPEG,,9,parachute
+n03888257_37362,train,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_37362.JPEG,,9,parachute
+n03888257_37133,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_37133.JPEG,,9,parachute
+n03888257_42848,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_42848.JPEG,,9,parachute
+n03888257_12055,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_12055.JPEG,,9,parachute
+n03888257_34081,train,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_34081.JPEG,,9,parachute
+ILSVRC2012_val_00009593,train,data/raw/imagenette/imagenette2-320/train/n03888257/ILSVRC2012_val_00009593.JPEG,,9,parachute
+n03888257_37365,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_37365.JPEG,,9,parachute
+n03888257_6230,train,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_6230.JPEG,,9,parachute
+n03888257_33265,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_33265.JPEG,,9,parachute
+n03888257_3839,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_3839.JPEG,,9,parachute
+n03888257_27166,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_27166.JPEG,,9,parachute
+n03888257_2499,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_2499.JPEG,,9,parachute
+n03888257_9066,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_9066.JPEG,,9,parachute
+n03888257_21027,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_21027.JPEG,,9,parachute
+n03888257_4355,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_4355.JPEG,,9,parachute
+n03888257_66552,train,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_66552.JPEG,,9,parachute
+n03888257_18023,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_18023.JPEG,,9,parachute
+n03888257_22018,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_22018.JPEG,,9,parachute
+n03888257_45124,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_45124.JPEG,,9,parachute
+n03888257_25611,train,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_25611.JPEG,,9,parachute
+n03888257_53003,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_53003.JPEG,,9,parachute
+n03888257_42680,train,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_42680.JPEG,,9,parachute
+n03888257_17690,train,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_17690.JPEG,,9,parachute
+n03888257_11730,train,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_11730.JPEG,,9,parachute
+ILSVRC2012_val_00026575,train,data/raw/imagenette/imagenette2-320/train/n03888257/ILSVRC2012_val_00026575.JPEG,,9,parachute
+n03888257_8381,train,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_8381.JPEG,,9,parachute
+n03888257_6541,train,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_6541.JPEG,,9,parachute
+n03888257_2791,train,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_2791.JPEG,,9,parachute
+n03888257_73606,train,data/raw/imagenette/imagenette2-320/train/n03888257/n03888257_73606.JPEG,,9,parachute
+n03888257_4042,train,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_4042.JPEG,,9,parachute
+n03888257_7130,train,data/raw/imagenette/imagenette2-320/val/n03888257/n03888257_7130.JPEG,,9,parachute
+n01440764_1337,test,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_1337.JPEG,,0,tench
+n01440764_7929,test,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_7929.JPEG,,0,tench
+n01440764_16220,test,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_16220.JPEG,,0,tench
+n01440764_7210,test,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_7210.JPEG,,0,tench
+n01440764_4517,test,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_4517.JPEG,,0,tench
+n01440764_17050,test,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_17050.JPEG,,0,tench
+ILSVRC2012_val_00017472,test,data/raw/imagenette/imagenette2-320/val/n01440764/ILSVRC2012_val_00017472.JPEG,,0,tench
+n01440764_2369,test,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_2369.JPEG,,0,tench
+n01440764_2853,test,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_2853.JPEG,,0,tench
+n01440764_13797,test,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_13797.JPEG,,0,tench
+n01440764_10320,train,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_10320.JPEG,,0,tench
+n01440764_2094,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_2094.JPEG,,0,tench
+n01440764_27811,train,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_27811.JPEG,,0,tench
+n01440764_3858,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_3858.JPEG,,0,tench
+n01440764_12090,train,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_12090.JPEG,,0,tench
+n01440764_10756,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_10756.JPEG,,0,tench
+n01440764_7774,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_7774.JPEG,,0,tench
+n01440764_5176,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_5176.JPEG,,0,tench
+n01440764_21191,train,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_21191.JPEG,,0,tench
+n01440764_8710,train,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_8710.JPEG,,0,tench
+n01440764_9191,train,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_9191.JPEG,,0,tench
+n01440764_10373,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_10373.JPEG,,0,tench
+n01440764_10847,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_10847.JPEG,,0,tench
+n01440764_13860,train,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_13860.JPEG,,0,tench
+n01440764_23259,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_23259.JPEG,,0,tench
+n01440764_8063,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_8063.JPEG,,0,tench
+n01440764_21790,train,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_21790.JPEG,,0,tench
+n01440764_12957,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_12957.JPEG,,0,tench
+n01440764_1973,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_1973.JPEG,,0,tench
+n01440764_1778,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_1778.JPEG,,0,tench
+n01440764_1764,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_1764.JPEG,,0,tench
+n01440764_8112,train,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_8112.JPEG,,0,tench
+n01440764_5068,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_5068.JPEG,,0,tench
+n01440764_30985,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_30985.JPEG,,0,tench
+n01440764_20650,train,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_20650.JPEG,,0,tench
+n01440764_19777,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_19777.JPEG,,0,tench
+n01440764_2043,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_2043.JPEG,,0,tench
+n01440764_12435,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_12435.JPEG,,0,tench
+n01440764_9780,train,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_9780.JPEG,,0,tench
+n01440764_8466,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_8466.JPEG,,0,tench
+n01440764_14530,train,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_14530.JPEG,,0,tench
+n01440764_12314,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_12314.JPEG,,0,tench
+n01440764_4221,train,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_4221.JPEG,,0,tench
+n01440764_11335,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_11335.JPEG,,0,tench
+n01440764_16957,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_16957.JPEG,,0,tench
+n01440764_14233,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_14233.JPEG,,0,tench
+n01440764_7876,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_7876.JPEG,,0,tench
+n01440764_519,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_519.JPEG,,0,tench
+n01440764_22277,train,data/raw/imagenette/imagenette2-320/train/n01440764/n01440764_22277.JPEG,,0,tench
+n01440764_14891,train,data/raw/imagenette/imagenette2-320/val/n01440764/n01440764_14891.JPEG,,0,tench

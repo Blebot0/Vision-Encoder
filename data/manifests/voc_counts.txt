@@ -1,0 +1,26 @@
+dataset: voc
+source: http://host.robots.ox.ac.uk/pascal/VOC/voc2012/VOCtrainval_11-May-2012.tar
+seed: 42
+n_train: 400
+n_test: 100
+class	train	test	total
+aeroplane	20	5	25
+bicycle	20	5	25
+bird	20	5	25
+boat	20	5	25
+bottle	20	5	25
+bus	20	5	25
+car	20	5	25
+cat	20	5	25
+chair	20	5	25
+cow	20	5	25
+diningtable	20	5	25
+dog	20	5	25
+horse	20	5	25
+motorbike	20	5	25
+person	20	5	25
+pottedplant	20	5	25
+sheep	20	5	25
+sofa	20	5	25
+train	20	5	25
+tvmonitor	20	5	25

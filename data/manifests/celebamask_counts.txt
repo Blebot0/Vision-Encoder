@@ -1,0 +1,8 @@
+dataset: celebamask
+source: https://huggingface.co/datasets/RichardErkhov/celebamask-hq/resolve/main/CelebAMask-HQ.zip
+seed: 42
+n_train: 400
+n_test: 100
+class	train	test	total
+female	225	62	287
+male	175	38	213

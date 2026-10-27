@@ -1,0 +1,16 @@
+dataset: eurosat
+source: https://zenodo.org/records/7711810/files/EuroSAT_RGB.zip
+seed: 42
+n_train: 400
+n_test: 100
+class	train	test	total
+AnnualCrop	40	10	50
+Forest	40	10	50
+HerbaceousVegetation	40	10	50
+Highway	40	10	50
+Industrial	40	10	50
+Pasture	40	10	50
+PermanentCrop	40	10	50
+Residential	40	10	50
+River	40	10	50
+SeaLake	40	10	50

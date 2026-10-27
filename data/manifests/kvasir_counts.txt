@@ -1,0 +1,8 @@
+dataset: kvasir
+source: https://datasets.simula.no/downloads/kvasir-seg.zip
+seed: 42
+n_train: 400
+n_test: 100
+class	train	test	total
+polyp	400	100	500
+note: constant retrieval label polyp

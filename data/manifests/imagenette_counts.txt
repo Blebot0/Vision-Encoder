@@ -1,0 +1,16 @@
+dataset: imagenette
+source: https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-320.tgz
+seed: 42
+n_train: 400
+n_test: 100
+class	train	test	total
+English springer	40	10	50
+French horn	40	10	50
+cassette player	40	10	50
+chain saw	40	10	50
+church	40	10	50
+garbage truck	40	10	50
+gas pump	40	10	50
+golf ball	40	10	50
+parachute	40	10	50
+tench	40	10	50

@@ -1,0 +1,14 @@
+# Grace compute nodes, module Python/3.11.5.
+# The PyPI torch wheel is the CUDA 13.0 build. It includes sm_75, which is the
+# Quadro RTX 6000. NumPy 2.5+ requires Python 3.12, so this pin stays on 2.4.
+# Pillow stays below 13 because gradio 6.30 requires pillow<13.
+# Install into ./venv on a GPU node. Do not install packages on the login node.
+torch==2.14.1
+torchvision==0.29.1
+transformers==5.21.0
+diffusers==0.42.0
+lpips==0.1.4
+pillow==12.3.0
+pandas==3.1.0
+numpy==2.4.6
+gradio==6.30.0
