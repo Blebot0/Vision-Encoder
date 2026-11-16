@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,miou,dice
+mae,facebook/vit-mae-base,voc,segmentation,400,100,42,0.295055091381073,0.4046798050403595

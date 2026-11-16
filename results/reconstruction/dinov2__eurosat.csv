@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,l1,lpips
+dinov2,facebook/dinov2-base,eurosat,reconstruction,400,100,42,0.11109522879123687,0.23925591468811036

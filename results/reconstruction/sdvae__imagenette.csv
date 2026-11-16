@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,l1,lpips
+sdvae,stabilityai/sd-vae-ft-mse,imagenette,reconstruction,400,100,42,0.16662634789943695,0.42263861894607546

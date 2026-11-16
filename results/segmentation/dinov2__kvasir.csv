@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,miou,dice
+dinov2,facebook/dinov2-base,kvasir,segmentation,400,100,42,0.8305808305740356,0.9029970169067383

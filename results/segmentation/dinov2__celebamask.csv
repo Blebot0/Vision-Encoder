@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,miou,dice
+dinov2,facebook/dinov2-base,celebamask,segmentation,400,100,42,0.5756548643112183,0.7020895481109619

@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,l1,lpips
+mae,facebook/vit-mae-base,food101,reconstruction,400,100,42,0.14454660415649415,0.2796846628189087

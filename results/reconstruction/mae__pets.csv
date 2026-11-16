@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,l1,lpips
+mae,facebook/vit-mae-base,pets,reconstruction,400,100,42,0.13793613910675048,0.2720661509037018

@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,l1,lpips
+sdvae,stabilityai/sd-vae-ft-mse,kvasir,reconstruction,400,100,42,0.09123415231704712,0.3022594332695007

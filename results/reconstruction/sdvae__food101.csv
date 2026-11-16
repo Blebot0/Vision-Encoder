@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,l1,lpips
+sdvae,stabilityai/sd-vae-ft-mse,food101,reconstruction,400,100,42,0.15745071828365326,0.37941391706466676

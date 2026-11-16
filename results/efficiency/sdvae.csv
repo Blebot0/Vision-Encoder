@@ -1,0 +1,5 @@
+encoder,stage,fps,peak_vram_mb,batch_size
+sdvae,encoder,163.8045036920222,451.453125,1
+sdvae,encoder+reconstruction,156.0518515527855,456.36962890625,1
+sdvae,encoder+retrieval,161.73930514632585,451.46826171875,1
+sdvae,encoder+segmentation,156.5862846770861,456.3681640625,1

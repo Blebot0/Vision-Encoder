@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,l1,lpips
+mae,facebook/vit-mae-base,celebamask,reconstruction,400,100,42,0.11445626676082611,0.19310839712619782

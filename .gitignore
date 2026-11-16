@@ -19,6 +19,8 @@ logs/*
 !logs/.gitkeep
 results/qualitative/*
 !results/qualitative/.gitkeep
+results/demo/*
+!results/demo/.gitkeep
 
 # LaTeX build artifacts
 *.aux

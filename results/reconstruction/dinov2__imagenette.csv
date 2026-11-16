@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,l1,lpips
+dinov2,facebook/dinov2-base,imagenette,reconstruction,400,100,42,0.29242592334747314,0.47191927671432493

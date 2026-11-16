@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,l1,lpips
+dinov2,facebook/dinov2-base,food101,reconstruction,400,100,42,0.2677614009380341,0.42736767053604124

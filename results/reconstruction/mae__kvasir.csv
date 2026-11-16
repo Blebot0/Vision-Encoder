@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,l1,lpips
+mae,facebook/vit-mae-base,kvasir,reconstruction,400,100,42,0.07731140404939651,0.1901787620782852

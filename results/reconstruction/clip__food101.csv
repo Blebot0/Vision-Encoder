@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,l1,lpips
+clip,openai/clip-vit-base-patch16,food101,reconstruction,400,100,42,0.3035440289974213,0.4887631154060364

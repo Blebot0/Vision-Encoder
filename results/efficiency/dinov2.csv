@@ -1,0 +1,5 @@
+encoder,stage,fps,peak_vram_mb,batch_size
+dinov2,encoder,184.5074035639345,348.587890625,1
+dinov2,encoder+reconstruction,167.23867177276995,357.9619140625,1
+dinov2,encoder+retrieval,174.65832878299173,349.34912109375,1
+dinov2,encoder+segmentation,167.27803010844883,357.96044921875,1

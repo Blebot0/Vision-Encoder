@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,l1,lpips
+mae,facebook/vit-mae-base,eurosat,reconstruction,400,100,42,0.05506612434983253,0.13475578397512436

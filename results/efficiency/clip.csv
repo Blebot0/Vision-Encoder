@@ -1,0 +1,5 @@
+encoder,stage,fps,peak_vram_mb,batch_size
+clip,encoder,193.98577829793402,345.8095703125,1
+clip,encoder+reconstruction,177.55006865729476,354.80859375,1
+clip,encoder+retrieval,188.5435425026299,346.57080078125,1
+clip,encoder+segmentation,178.04186397254603,354.80712890625,1

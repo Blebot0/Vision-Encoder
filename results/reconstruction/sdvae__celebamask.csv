@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,l1,lpips
+sdvae,stabilityai/sd-vae-ft-mse,celebamask,reconstruction,400,100,42,0.12491800546646119,0.28621177434921263

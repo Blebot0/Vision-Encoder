@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,miou,dice
+sdvae,stabilityai/sd-vae-ft-mse,pets,segmentation,400,100,42,0.6033130884170532,0.7459744215011597

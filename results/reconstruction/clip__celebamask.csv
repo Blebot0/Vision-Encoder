@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,l1,lpips
+clip,openai/clip-vit-base-patch16,celebamask,reconstruction,400,100,42,0.24478962600231172,0.34021524429321287

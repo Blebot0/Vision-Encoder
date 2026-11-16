@@ -1,0 +1,2 @@
+encoder,checkpoint_id,dataset,task,n_train,n_test,seed,miou,dice
+clip,openai/clip-vit-base-patch16,voc,segmentation,400,100,42,0.29871082305908203,0.40677234530448914
