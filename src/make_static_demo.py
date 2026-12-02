@@ -93,7 +93,10 @@ def _sheet_tile(task, encoder, dataset, image_id):
 
 def _save_rgb(path, dest):
     Image = _image()
-    image = Image.open(abs_path(path)).convert("RGB")
+    filename = abs_path(path)
+    if not os.path.isfile(filename):
+        raise SystemExit("missing image %s" % filename)
+    image = Image.open(filename).convert("RGB")
     image = image.resize((IMAGE_SIZE, IMAGE_SIZE), Image.BILINEAR)
     image.save(dest, format="PNG")
 
@@ -124,7 +127,10 @@ def _class_id(dataset, pixel):
 
 def _save_mask(dataset, path, dest):
     Image = _image()
-    image = Image.open(abs_path(path))
+    filename = abs_path(path)
+    if not os.path.isfile(filename):
+        raise SystemExit("missing image %s" % filename)
+    image = Image.open(filename)
     if dataset == "kvasir":
         image = image.convert("L")
     image = image.resize((IMAGE_SIZE, IMAGE_SIZE), Image.NEAREST)

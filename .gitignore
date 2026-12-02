@@ -19,8 +19,6 @@ logs/*
 !logs/.gitkeep
 results/qualitative/*
 !results/qualitative/.gitkeep
-results/demo/*
-!results/demo/.gitkeep
 
 # LaTeX build artifacts
 *.aux
@@ -32,3 +30,28 @@ results/demo/*
 *.out
 *.synctex.gz
 *.toc
+
+# Local only: presentation, class report, and DINOv3
+.ppt_pkgs/
+assets/presentation/
+scripts/build_pptx.slurm
+/Final Presentation_*.pdf
+
+assets/report.pdf
+assets/main.pdf
+assets/main.tex
+assets/math_definition.tex
+assets/section/
+assets/figure/
+assets/neurips_2024.sty
+assets/neurips_2024.sty.official
+assets/plain.bst
+scripts/compile_report.slurm
+
+results/efficiency/dinov3.csv
+results/reconstruction/dinov3__*.csv
+results/retrieval/dinov3__*.csv
+results/segmentation/dinov3__*.csv
+scripts/dinov3_cache.slurm
+
+.vscode/

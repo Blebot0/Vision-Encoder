@@ -1,6 +1,6 @@
 #!/bin/bash
-# Create ./venv, install requirements.txt, build the static demo, and serve it.
-# The page reads stored results. It does not call the encoders.
+# Create ./venv, install requirements.txt, and serve the stored demo page.
+# The pictures are already in results/demo/. Rebuilding them needs data/raw.
 #
 #   bash scripts/serve_demo.sh
 #   PORT=18761 bash scripts/serve_demo.sh
@@ -22,7 +22,14 @@ if [[ ! -f "$ROOT/venv/.requirements-installed" ]]; then
   touch "$ROOT/venv/.requirements-installed"
 fi
 
-python -m src.make_static_demo "$@"
+PAGE="$ROOT/results/demo/index.html"
+if [[ $# -gt 0 ]]; then
+  python -m src.make_static_demo "$@"
+elif [[ ! -f "$PAGE" ]]; then
+  python -m src.make_static_demo
+else
+  echo "Serving the stored page in results/demo/"
+fi
 echo "Interactive demo at http://127.0.0.1:${PORT}/"
 echo "Pick a dataset, then press Run."
 exec python -m http.server "$PORT" --directory "$ROOT/results/demo"

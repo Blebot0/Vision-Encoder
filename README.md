@@ -54,17 +54,17 @@ Training uses the last epoch only. A blurry CLIP or DINOv2 reconstruction is an 
 
 ## Interactive demo
 
-From the repo root, with the result files listed below already in place:
+From the repo root:
 
 ```bash
 bash scripts/serve_demo.sh
 ```
 
-That script creates `./venv`, installs [requirements.txt](requirements.txt) into it, runs `python -m src.make_static_demo`, and serves `results/demo/` at `http://127.0.0.1:18760/`. A second run reuses the existing environment. `PORT=18761 bash scripts/serve_demo.sh` uses another port. Stop the server with Ctrl-C.
+That script creates `./venv`, installs [requirements.txt](requirements.txt) into it, and serves the stored page in `results/demo/` at `http://127.0.0.1:18760/`. It does not read `data/raw`. A second run reuses the existing environment. `PORT=18761 bash scripts/serve_demo.sh` uses another port. Stop the server with Ctrl-C.
 
 Pick a dataset and press Run. CLIP, DINOv2, MAE, and SD-VAE appear one after another. The pictures are the stored readout for that dataset's first seed-42 test image: the input and the retrieval neighbors come from the manifest image files, and each reconstruction or predicted mask is the top-left tile of that cell's qualitative sheet. The scores are the test-set rows in the result CSVs. Run reveals those stored files. On Grace, `sbatch scripts/static_demo.slurm` is the same build and also checks the project inode quota. Machines without `lfs` skip that check.
 
-Inputs, for `clip`, `dinov2`, `mae`, and `sdvae`:
+Rebuilding the pictures needs these inputs, for `clip`, `dinov2`, `mae`, and `sdvae`. The served page does not:
 
 - `data/manifests/<dataset>.csv` and the image files named in those rows
 - `results/reconstruction/<encoder>__<dataset>.csv` and `results/retrieval/<encoder>__<dataset>.csv` for all eight datasets
