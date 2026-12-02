@@ -1,6 +1,8 @@
 \section{Problem Description}
 
-CLIP, DINOv2, MAE, and the Latent Diffusion autoencoder all map an image to a vector or a feature map, but the losses differ: image-text matching \cite{radford2021clip}, teacher-student self-supervision \cite{oquab2024dinov2}, masked pixel reconstruction \cite{he2022mae}, and a latent trained so a decoder can invert it \cite{rombach2022ldm}. People still swap these encoders as if the only difference is a leaderboard number. The motivation is to hold the readout fixed (Figure~1): freeze four public checkpoints and train the same small decoder separately on each. Token grids are $14\times14$, $16\times16$, or $28\times28$, so I interpolate to one map. CLIP and DINOv2 are not invertible, so a blurry reconstruction is not automatically a failure. Domain shift is the real test. The decoder has to stay small, or I stop measuring the encoder.
+CLIP, DINOv2, MAE, and the Latent Diffusion autoencoder all map an image to a vector or a feature map, but the training objectives differ: image--text matching \cite{radford2021clip}, teacher--student self-supervision \cite{oquab2024dinov2}, masked pixel reconstruction \cite{he2022mae}, and a latent trained so a decoder can invert it \cite{rombach2022ldm}. Practice still treats these encoders as interchangeable backbones whose only difference is a leaderboard number. That assumption is hard to check in published tables, because each paper uses its own readout and its own suite.
+
+This project holds the readout fixed (Figure~1): freeze four public checkpoints and train the same small head separately on each frozen map. Token grids are $14\times14$, $16\times16$, or $28\times28$, so a linear adapter and bilinear resize map every encoder to one shared \texttt{FeatureMap}. CLIP and DINOv2 are not invertible, so a blurry reconstruction is an expected readout, not a failed run. Domain shift across eight datasets is the real comparison. The head stays small so the score measures the encoder.
 
 \begin{center}
 \vspace{-0.25em}
@@ -11,19 +13,43 @@ CLIP, DINOv2, MAE, and the Latent Diffusion autoencoder all map an image to a ve
 
 \section{Related Work}
 
-CLIP reports zero-shot and linear-probe transfer on more than 30 datasets \cite{radford2021clip}. DINOv2 reports frozen features that beat OpenCLIP on most of their benches, and treats linear probing of MAE as the weaker readout \cite{oquab2024dinov2,he2022mae}. The LDM autoencoder is scored on how well its own decoder inverts the latent \cite{rombach2022ldm}. Linear probes are the usual frozen readout \cite{chen2020simclr,radford2021clip}. None of those tables train the same small head on the same images for reconstruction, retrieval, and segmentation.
+CLIP reports zero-shot and linear-probe transfer on more than 30 datasets \cite{radford2021clip}. Those tables mostly ask whether a global embedding is linearly separable or text-aligned. They do not ask whether the same frozen map can recover pixels or dense masks under a shared decoder budget.
+
+DINOv2 shows that curated self-distillation yields frozen features that beat OpenCLIP on many image- and pixel-level benches, and treats linear probing of MAE as the weaker frozen readout \cite{oquab2024dinov2,he2022mae}. MAE itself is strongest after supervised finetuning; its frozen features are known to be less stable under $k$-NN-style readouts than under linear probes. The LDM / SD-VAE is scored on how well its own decoder inverts the latent for generation \cite{rombach2022ldm}, not on retrieval or segmentation with an independent head.
+
+Linear probes remain the default frozen evaluation \cite{chen2020simclr,radford2021clip}. The gap this proposal fills is simple: none of those tables train the \emph{same} small head on the \emph{same} images for reconstruction, retrieval, and segmentation at once. Without that control, encoder ``wins'' mix objective, readout capacity, and data.
 
 \section{Proposed Method}
 
-I use \texttt{openai/clip-vit-base-patch16}, \texttt{facebook/dinov2-base}, \texttt{facebook/vit-mae-base}, and the encoder of \texttt{stabilityai/sd-vae-ft-mse}. Each frozen wrapper returns a \texttt{FeatureMap} $(B, 256, 16, 16)$ and a global vector. A trained linear adapter maps channels to 256 and bilinear interpolation maps the grid to $16\times16$. Reconstruction is a short upsample stack with no skips, loss L1 plus $0.1$ LPIPS \cite{zhang2018lpips}. Segmentation reuses that trunk and ends in a $1\times1$ classifier (cross-entropy plus Dice). Retrieval caches the L2-normalized global vector and reports 5-NN, Recall@5, and a linear probe. Architecture is shared. Weights are not.
+\paragraph{Encoders.} Checkpoints: \texttt{openai/clip-vit-base-patch16}, \texttt{facebook/dinov2-base}, \texttt{facebook/vit-mae-base}, and the encoder of \texttt{stabilityai/sd-vae-ft-mse}. Each frozen wrapper returns its native map. MAE runs with no masked tokens and an unshuffled patch order. SD-VAE uses the posterior mean (no sampling).
+
+\paragraph{Shared adapter.} A trained $1\times1$ convolution maps channels to 256; bilinear interpolation resizes the grid to $16\times16$. The trunk after that adapter is identical in architecture for every encoder; weights are separate per encoder and per task.
+
+\paragraph{Heads and losses.}
+\begin{itemize}
+\item \textbf{Reconstruction.} Short upsample stack with no skip connections. Loss
+$\mathcal{L}_{\mathrm{rec}} = \| \hat{x} - x \|_1 + 0.1\,\mathrm{LPIPS}(\hat{x}, x)$ \cite{zhang2018lpips}.
+L1 targets pixel fidelity; LPIPS targets perceptual structure.
+\item \textbf{Segmentation.} Same trunk, then a $1\times1$ classifier.
+$\mathcal{L}_{\mathrm{seg}} = \mathrm{CE} + (1 - \overline{\mathrm{Dice}})$, ignoring label 255 in both terms. CE drives per-pixel class correctness; Dice drives region overlap.
+\item \textbf{Retrieval.} Mean-pool the adapted map; L2-normalize a copy for cosine 5-NN and Recall@5; train a linear probe on the unnormalized vector \cite{chen2020simclr,radford2021clip}.
+\end{itemize}
+
+\paragraph{Why this design.} A heavy decoder would absorb encoder differences. Keeping the head small and the images matched isolates what each frozen map still supports.
 
 \section{Datasets, Metrics, and Evaluation Plan}
 
-Eight public domains, 500 images each, 400/100, seed 42. Recon and retrieval on Imagenette, Food-101, EuroSAT, and QuickDraw; those plus segmentation on Pets, VOC, CelebAMask, and Kvasir. Metrics: L1 and LPIPS \cite{zhang2018lpips}; 5-NN, Recall@5, linear probe \cite{chen2020simclr,radford2021clip}; mIoU and Dice; FPS and VRAM. Numbers come from the CSVs.
+Eight public domains, 500 images each, split 400/100 with seed 42. Reconstruction and retrieval on all eight (Imagenette, Food-101, EuroSAT, QuickDraw, Pets, VOC, CelebAMask, Kvasir). Segmentation on the four mask sets (Pets, VOC, CelebAMask, Kvasir). Metrics: L1 and LPIPS; 5-NN, Recall@5, linear probe; mIoU and Dice; FPS and peak VRAM. Training: AdamW, lr $10^{-3}$, weight decay $10^{-4}$, batch 32, 40 epochs, no augmentation; report the last epoch. Numbers come from the CSVs and the class report.
 
-\section{Expected Results}
+\section{Expected Results and Discussion}
 
-This project will produce (1) an understanding of whether published encoder gaps still appear under a fixed readout; (2) a comparison protocol, not a new backbone; (3) a class report, not a publication plan; and (4) public code and a demo.
+The project will produce (1) evidence of whether published encoder gaps remain under a fixed readout; (2) a reusable comparison protocol rather than a new backbone; (3) a class report with tables, figures, and a demo; and (4) public code.
+
+Working hypothesis, grounded in prior work: MAE and SD-VAE should lead reconstruction because they were trained for invertibility; DINOv2 should lead dense / semantic readouts; CLIP should stay competitive at retrieval and efficiency but not at pixel recovery. If those orderings flip under the shared head, the flip is itself the finding: the ``best'' encoder depends on the question asked of the frozen map.
+
+\paragraph{Usability.} Prefer MAE when pixel recovery matters; DINOv2 when masks or dense structure matter; CLIP or DINOv2 when retrieval speed and semantics matter. SD-VAE alone is a weak substitute for a semantic backbone.
+
+\paragraph{Limits to keep explicit.} Small test splits; Kvasir retrieval is a constant class; CelebAMask retrieval uses the \texttt{Male} attribute rather than face parts; no backbone finetuning.
 
 \noindent
 \begin{minipage}[t]{0.55\textwidth}

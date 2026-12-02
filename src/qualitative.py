@@ -26,7 +26,7 @@ from PIL import Image
 from src.cache import inode_headroom
 from src.data.datasets import SEG_CLASSES, num_retrieval_classes, split_rows
 from src.data.manifest import ROOT
-from src.encoders import CHECKPOINT_IDS
+from src.encoders import CHECKPOINT_IDS, ENCODER_NAMES
 from src.evaluate import result_path, write_retrieval_neighbors
 from src.heads import build_head
 from src.metrics import five_nn
@@ -189,7 +189,7 @@ def main(argv):
     parser = argparse.ArgumentParser()
     parser.add_argument("--encoder", choices=tuple(CHECKPOINT_IDS))
     args = parser.parse_args(argv[1:])
-    encoders = [args.encoder] if args.encoder else list(CHECKPOINT_IDS)
+    encoders = [args.encoder] if args.encoder else list(ENCODER_NAMES)
     cells = [cell for encoder in encoders for cell in _cells(encoder)]
     image_cells = sum(1 for task, _encoder, _dataset in cells if task != "retrieval")
     needed = image_cells * 3 + INODE_MARGIN

@@ -6,14 +6,16 @@ The checkpoints are `openai/clip-vit-base-patch16`, `facebook/dinov2-base`, `fac
 
 ## What the commands write
 
-| Step | Command | Output |
-|---|---|---|
-| Manifests | `scripts/download_raw.sh`, then `python -m src.data.manifest check` | `data/manifests/<dataset>.csv`, 400 train and 100 test, seed 42 |
-| Feature cache | `sbatch scripts/train.slurm cache <encoder> <dataset>` | `data/cache/<encoder>/<dataset>/<image_id>.pt` |
-| Train one cell | `sbatch scripts/train.slurm <task> <encoder> <dataset>` | `checkpoints/<task>/<encoder>__<dataset>.pt` and `results/<task>/<encoder>__<dataset>.csv` |
-| Efficiency | `sbatch scripts/train.slurm efficiency <encoder>` | `results/efficiency/<encoder>.csv` |
-| Test-set sheets | `sbatch scripts/qualitative.slurm` | `results/qualitative/<task>/<encoder>__<dataset>/sheet.png` |
-| Interactive demo | `sbatch scripts/static_demo.slurm`, then `scripts/serve_demo.sh` | `results/demo/index.html` at `http://127.0.0.1:18760/` |
+
+| Step             | Command                                                             | Output                                                                                     |
+| ---------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| Manifests        | `scripts/download_raw.sh`, then `python -m src.data.manifest check` | `data/manifests/<dataset>.csv`, 400 train and 100 test, seed 42                            |
+| Feature cache    | `sbatch scripts/train.slurm cache <encoder> <dataset>`              | `data/cache/<encoder>/<dataset>/<image_id>.pt`                                             |
+| Train one cell   | `sbatch scripts/train.slurm <task> <encoder> <dataset>`             | `checkpoints/<task>/<encoder>__<dataset>.pt` and `results/<task>/<encoder>__<dataset>.csv` |
+| Efficiency       | `sbatch scripts/train.slurm efficiency <encoder>`                   | `results/efficiency/<encoder>.csv`                                                         |
+| Test-set sheets  | `sbatch scripts/qualitative.slurm`                                  | `results/qualitative/<task>/<encoder>__<dataset>/sheet.png`                                |
+| Interactive demo | `bash scripts/serve_demo.sh` | `results/demo/index.html` at `http://127.0.0.1:18760/` |
+
 
 Encoders are `clip`, `dinov2`, `mae`, and `sdvae`. Datasets are `imagenette`, `food101`, `eurosat`, `quickdraw`, `pets`, `voc`, `celebamask`, and `kvasir`. Segmentation is only defined for `pets`, `voc`, `celebamask`, and `kvasir`. Reconstruction and retrieval use all eight.
 
@@ -52,23 +54,29 @@ Training uses the last epoch only. A blurry CLIP or DINOv2 reconstruction is an 
 
 ## Interactive demo
 
-The page in `results/demo/` is the demo that runs on the login node. Pick a dataset and press Run. CLIP, DINOv2, MAE, and SD-VAE appear one after another. Those pictures are the stored readout for that dataset's first seed-42 test image. The button does not call the encoders.
-
-The generated page and PNGs are not committed. Build them after the checkpoints, raw images, and qualitative sheets exist:
+From the repo root, with the result files listed below already in place:
 
 ```bash
-sbatch scripts/static_demo.slurm
-scripts/serve_demo.sh
+bash scripts/serve_demo.sh
 ```
 
-Open `http://127.0.0.1:18760/`. If the PNGs are already in `results/demo/`, rebuild the HTML without rewriting images:
+That script creates `./venv`, installs [requirements.txt](requirements.txt) into it, runs `python -m src.make_static_demo`, and serves `results/demo/` at `http://127.0.0.1:18760/`. A second run reuses the existing environment. `PORT=18761 bash scripts/serve_demo.sh` uses another port. Stop the server with Ctrl-C.
+
+Pick a dataset and press Run. CLIP, DINOv2, MAE, and SD-VAE appear one after another. The pictures are the stored readout for that dataset's first seed-42 test image: the input and the retrieval neighbors come from the manifest image files, and each reconstruction or predicted mask is the top-left tile of that cell's qualitative sheet. The scores are the test-set rows in the result CSVs. Run reveals those stored files. On Grace, `sbatch scripts/static_demo.slurm` is the same build and also checks the project inode quota. Machines without `lfs` skip that check.
+
+Inputs, for `clip`, `dinov2`, `mae`, and `sdvae`:
+
+- `data/manifests/<dataset>.csv` and the image files named in those rows
+- `results/reconstruction/<encoder>__<dataset>.csv` and `results/retrieval/<encoder>__<dataset>.csv` for all eight datasets
+- `results/segmentation/<encoder>__<dataset>.csv` for `pets`, `voc`, `celebamask`, and `kvasir`
+- `results/qualitative/reconstruction/<encoder>__<dataset>/sheet.png` and `ids.txt` for all eight datasets
+- `results/qualitative/segmentation/<encoder>__<dataset>/sheet.png` and `ids.txt` for the four segmentation datasets
+
+If the PNGs are already in `results/demo/`, rewrite the HTML from the CSVs and manifests, then serve it:
 
 ```bash
-python3 -m src.make_static_demo --html-only
-scripts/serve_demo.sh
+bash scripts/serve_demo.sh --html-only
 ```
-
-`scripts/serve_demo.sh` exits with the build command if `results/demo/index.html` is missing. `PORT=18761 scripts/serve_demo.sh` uses another port.
 
 The Gradio app is the live alternative. It needs an A100 and loads the trained heads for Pets, VOC, CelebAMask, or Kvasir:
 

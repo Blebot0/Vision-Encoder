@@ -2,6 +2,8 @@
 # Static test-set page. CPU only.
 #
 #   sbatch scripts/static_demo.slurm
+#   sbatch scripts/static_demo.slurm --html-only
+#   scripts/serve_demo.sh
 
 ##NECESSARY JOB SPECIFICATIONS
 #SBATCH --job-name=static_demo
@@ -31,5 +33,5 @@ export PYTHONDONTWRITEBYTECODE=1
 mkdir -p "$TMPDIR"
 
 echo "=== static demo host=$(hostname) ==="
-python -m src.make_static_demo
+python -m src.make_static_demo "$@"
 echo "Script Ended"

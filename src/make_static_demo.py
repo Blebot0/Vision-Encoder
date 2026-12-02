@@ -11,9 +11,11 @@ import argparse
 import csv
 import html
 import os
+import shutil
+import subprocess
 import sys
 
-from src.data.manifest import ROOT, manifest_path, read_manifest
+from src.data.manifest import ROOT, abs_path, manifest_path, read_manifest
 
 ENCODER_LABELS = {
     "clip": "CLIP",
@@ -44,6 +46,9 @@ RETR_METRICS = (
     ("linear_probe_acc", "probe", True),
 )
 SEG_DATASETS = ("pets", "voc", "celebamask", "kvasir")
+IMAGE_SIZE = 224
+# Same project quota as src.cache. Checked only when the Grace `lfs` tool exists.
+PROJECT_QUOTA = "229925"
 # Eight inputs, 32 reconstructions, 16 predicted masks, 4 targets, 160 neighbors.
 INODE_MARGIN = 400
 NEEDED_FILES = 230
@@ -53,34 +58,83 @@ def _demo_dir():
     return os.path.join(ROOT, "results", "demo")
 
 
-def _sheet_tile(task, encoder, dataset, image_id):
-    from PIL import Image
+def _grace_inode_headroom():
+    """Return free project inodes on Grace, or None where `lfs` is absent."""
+    if shutil.which("lfs") is None:
+        return None
+    output = subprocess.check_output(
+        ["lfs", "quota", "-p", PROJECT_QUOTA, "/scratch"], universal_newlines=True
+    )
+    for line in output.splitlines():
+        parts = line.split()
+        if len(parts) >= 8 and parts[0] == "/scratch":
+            return int(parts[7]) - int(parts[5])
+    raise RuntimeError("could not read project inode quota")
 
+
+def _image():
+    try:
+        from PIL import Image
+    except ImportError:
+        raise SystemExit("Pillow is required: python3 -m pip install pillow")
+    return Image
+
+
+def _sheet_tile(task, encoder, dataset, image_id):
+    Image = _image()
     directory = os.path.join(ROOT, "results", "qualitative", task, "%s__%s" % (encoder, dataset))
     with open(os.path.join(directory, "ids.txt")) as handle:
         first = handle.readline().strip()
     if first != image_id:
         raise SystemExit("%s %s %s sheet starts at %s, not %s" % (task, encoder, dataset, first, image_id))
     sheet = Image.open(os.path.join(directory, "sheet.png"))
-    return sheet.crop((0, 0, 224, 224))
+    return sheet.crop((0, 0, IMAGE_SIZE, IMAGE_SIZE))
 
 
-def _save_rgb(tensor, path):
-    from PIL import Image
+def _save_rgb(path, dest):
+    Image = _image()
+    image = Image.open(abs_path(path)).convert("RGB")
+    image = image.resize((IMAGE_SIZE, IMAGE_SIZE), Image.BILINEAR)
+    image.save(dest, format="PNG")
 
-    array = (tensor.clamp(0, 1) * 255.0).round().byte().permute(1, 2, 0).numpy()
-    Image.fromarray(array, mode="RGB").save(path, format="PNG")
+
+def _palette_color(class_id):
+    red = green = blue = 0
+    value = class_id
+    for bit in range(8):
+        red |= ((value >> 0) & 1) << (7 - bit)
+        green |= ((value >> 1) & 1) << (7 - bit)
+        blue |= ((value >> 2) & 1) << (7 - bit)
+        value >>= 3
+    return (red, green, blue)
 
 
-def _colorize(mask):
-    from PIL import Image
+def _class_id(dataset, pixel):
+    value = pixel[0] if isinstance(pixel, tuple) else pixel
+    if dataset == "kvasir":
+        return 1 if value > 127 else 0
+    if dataset == "pets":
+        if value == 2:
+            return 0
+        if value == 1:
+            return 1
+        return 255
+    return int(value)
 
-    from src.qualitative import PALETTE
 
-    color = PALETTE[mask.numpy()]
-    color = color.copy()
-    color[mask.numpy() == 255] = 0
-    return Image.fromarray(color, mode="RGB")
+def _save_mask(dataset, path, dest):
+    Image = _image()
+    image = Image.open(abs_path(path))
+    if dataset == "kvasir":
+        image = image.convert("L")
+    image = image.resize((IMAGE_SIZE, IMAGE_SIZE), Image.NEAREST)
+    colors = []
+    for pixel in image.getdata():
+        class_id = _class_id(dataset, pixel)
+        colors.append((0, 0, 0) if class_id == 255 else _palette_color(class_id))
+    painted = Image.new("RGB", image.size)
+    painted.putdata(colors)
+    painted.save(dest, format="PNG")
 
 
 def _rows(dataset):
@@ -184,8 +238,7 @@ def build_dataset(dataset, by_id, write_images=True):
     folder = os.path.join(_demo_dir(), dataset)
     if write_images:
         os.makedirs(folder, exist_ok=True)
-        from src.data.datasets import load_rgb
-        _save_rgb(load_rgb(query["path"]), os.path.join(folder, "input.png"))
+        _save_rgb(query["path"], os.path.join(folder, "input.png"))
     parts = ["<section id=\"%s\">" % dataset]
     heading = DATASET_LABELS[dataset]
     subtitle = image_id if not pretty_label else "%s · %s" % (image_id, pretty_label)
@@ -222,8 +275,7 @@ def build_dataset(dataset, by_id, write_images=True):
         seg_scores, seg_winners = _load_scores("segmentation", dataset, SEG_METRICS)
         masks = [_figure("%s/seg_target.png" % dataset, "Target")]
         if write_images:
-            from src.data.datasets import load_mask
-            _colorize(load_mask(dataset, query["mask_path"])).save(os.path.join(folder, "seg_target.png"), format="PNG")
+            _save_mask(dataset, query["mask_path"], os.path.join(folder, "seg_target.png"))
         for encoder in ENCODERS:
             name = "seg_%s.png" % encoder
             if write_images:
@@ -248,8 +300,7 @@ def build_dataset(dataset, by_id, write_images=True):
             row = by_id[neighbor_id]
             name = "neighbor_%s_%d.png" % (encoder, index + 1)
             if write_images:
-                from src.data.datasets import load_rgb
-                _save_rgb(load_rgb(row["path"]), os.path.join(folder, name))
+                _save_rgb(row["path"], os.path.join(folder, name))
             neighbor_label = _pretty(row.get("label_name") or neighbor_id)
             kind = ""
             if dataset != "kvasir" and label:
@@ -437,12 +488,12 @@ def main(argv):
     parser.add_argument("--html-only", action="store_true")
     args = parser.parse_args(argv[1:])
     if not args.html_only:
-        from src.cache import inode_headroom
-        headroom = inode_headroom()
-        needed = NEEDED_FILES + INODE_MARGIN
-        print("inode headroom %d needed %d" % (headroom, needed))
-        if headroom < needed:
-            raise SystemExit("inode headroom %d is below %d" % (headroom, needed))
+        headroom = _grace_inode_headroom()
+        if headroom is not None:
+            needed = NEEDED_FILES + INODE_MARGIN
+            print("inode headroom %d needed %d" % (headroom, needed))
+            if headroom < needed:
+                raise SystemExit("inode headroom %d is below %d" % (headroom, needed))
     os.makedirs(_demo_dir(), exist_ok=True)
     sections = []
     for dataset in DATASETS:
